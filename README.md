@@ -8,7 +8,7 @@ An independent project, not run by or affiliated with UC Santa Cruz.
 
 ## Credits
 
-- **Wonka**: the idea and the prompt
+- **[Wonka](https://github.com/Wonka15)**: the idea and the prompt
 - **[LexZeon](https://github.com/LexZeon)**: ran the AI and keeps the site up
 - **Claude**, by Anthropic: built it
 - **Niko**, the Discord bot: asked what the boundary should be
@@ -19,7 +19,7 @@ Slug Plate is open source. Future developers are welcome to revise it, fix it, o
 
 There is nothing to install or build. The site is `index.html` plus `map.js`.
 
-1. Fork this repository and make a branch.
+1. Fork this repository and make a branch. Collaborators can branch right here.
 2. Edit `index.html`. On GitHub, the pencil icon does this in the browser.
 3. To see your change, turn on Pages in your fork: Settings, Pages, pick your branch, Save. Your copy opens at `your-name.github.io/slug-plate`. This works from a phone or tablet.
 4. Open a pull request here. Once it is merged, the site updates by itself.
