@@ -37,7 +37,7 @@ Listings expire. A weekly pattern shows only for a set number of days after it w
 - `CHECKED` in `index.html` is the date everything was last checked. To confirm a single place, give it its own date: `c:'2027-01-05'`.
 - `keep` on a place overrides how many days it lasts.
 - Every Monday, `check_sources.py` runs on GitHub and opens an issue when the food bank posts a new calendar, the UCSC page changes, a source link breaks, or a check is overdue. It never changes a listing.
-- After updating the listings, put the new values in `sources.json` and close the issue.
+- After updating the listings, put the new values in `sources.json`. The issue closes itself at the next check.
 
 ## Where the information comes from
 

@@ -52,8 +52,8 @@ def find_problems(page, known, answers, today):
         found.append(f"The [UCSC page]({UCSC}) changed on {date[1]}. Listings use {known['ucsc_page_modified']}.")
 
     for url, (status, _) in sorted(answers.items()):
-        # 401, 403 and 429 mean the site turns robots away, not that the page is gone.
-        if url not in (FOOD_BANK, UCSC) and status not in (200, 401, 403, 429):
+        # 202, 401, 403 and 429 mean the site turns robots away, not that the page is gone.
+        if url not in (FOOD_BANK, UCSC) and status not in (200, 202, 401, 403, 429):
             found.append(f"This source did not open ({status or 'no answer'}): {url}")
 
     checked = datetime.date.fromisoformat(re.search(r"const CHECKED='([\d-]+)'", page)[1])

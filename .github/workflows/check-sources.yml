@@ -35,3 +35,13 @@ jobs:
             gh issue edit "$number" --body-file issue.md
             gh issue comment "$number" --body "The list above changed."
           fi
+      - name: Close the issue when all is well
+        if: hashFiles('issue.md') == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          number=$(gh issue list --label source-check --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "The latest check found nothing to fix."
+          fi
