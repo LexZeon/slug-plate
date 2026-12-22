@@ -9,7 +9,7 @@ An independent project, not run by or affiliated with UC Santa Cruz.
 ## Credits
 
 - **[Wonka](https://github.com/Wonka15)**: the idea and the prompt
-- **[LexZeon](https://github.com/LexZeon)**: ran the AI and keeps the site up
+- **[LexZeon](https://github.com/LexZeon)**: ran the AI and hosts the site
 - **Claude**, by Anthropic: built it
 - **Niko**, the Discord bot: asked what the boundary should be
 

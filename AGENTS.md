@@ -68,6 +68,25 @@ Weekly patterns expire 31 days after the last check for food bank sites, 45 for 
 4. The note about the January calendar is in the function `note`. Update or remove it.
 5. Update `CHECKED`, or `c` on the places you checked, and the link in `sources.json`.
 
+## Keeping it running
+
+The site stays online by itself, but the listings need a person. If nobody checks anything after December 21, 2026, they disappear in this order:
+
+| Last day shown | What goes |
+| --- | --- |
+| January 21, 2027 | All food bank distributions |
+| February 4, 2027 | Listings with a weak source |
+| March 21, 2027 | Everything else. The list is empty except for the food hotline |
+
+What keeps it going:
+
+- **Every month:** read the new food bank calendar and follow the steps above.
+- **When GitHub opens an issue called "Some listings need checking":** work through it. It is checked every Monday. Press Watch on the repository, or you may not hear about it.
+- **Every quarter:** check the other listings against their sources, then move their dates.
+- GitHub switches off the Monday check after 60 days without activity in the repository. Turn it back on in the Actions tab, under Check sources.
+
+Any collaborator can merge a pull request, and merging to `main` updates the site in about a minute. There is no need to wait for LexZeon. Only the account that owns the repository can invite people or transfer it. A transfer changes the site's address, and the old one does not redirect.
+
 ## How the site should sound and look
 
 - Plain, friendly, short. The reader may be hungry and on a phone.
